@@ -18,13 +18,14 @@ def get_data(request: Request):
                 detail=f"Column '{col}' not found. Available columns: {list(df.columns)}"
             )
         filtered_df = filtered_df[filtered_df[col].astype(str) == val]
-        
-    return filtered_df.to_dict(orient="records")
+    
+    # Replace Pandas NaN with None so it serializes cleanly to JSON null
+    clean_df = filtered_df.astype(object).where(pd.notnull(filtered_df), None)
+    return clean_df.to_dict(orient="records")
 
 @app.get("/columns")
 def get_columns():
     return {"columns": list(df.columns)}
 
-# Add this block so OpenShift starts the server when running `python app.py`
 if __name__ == "__main__":
     uvicorn.run("app:app", host="0.0.0.0", port=8080)
