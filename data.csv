@@ -1,0 +1,241 @@
+personnel_id,personnel_name,department_name,camp_id,employment_status,personnel_type,join_date,data_owner
+PER0001,Robin Low,Operations Support,CAMP-A01,Active,Civilian,2019-01-10,HR Data Steward
+PER0002,Harper Goh,Facilities Operations,CAMP-B02,Active,Contractor,2019-01-19,HR Data Steward
+PER0003,Avery Ng,Logistics Services,CAMP-C03,Active,Regular,2019-01-28,HR Data Steward
+PER0004,Kai Ho,Administration,CAMP-A01,Active,Civilian,2019-02-06,HR Data Steward
+PER0005,Jordan Chan,Training Support,CAMP-B02,Active,Contractor,2019-02-15,HR Data Steward
+PER0006,Skyler Chua,Medical Administration,CAMP-C03,Active,Regular,2019-02-24,HR Data Steward
+PER0007,Casey Lee,,CAMP-A01,Active,Civilian,2019-03-05,HR Data Steward
+PER0008,Reese Yeo,Facilities Operations,CAMP-B02,Active,Contractor,2019-03-14,HR Data Steward
+PER0009,Morgan Teo,Logistics Services,CAMP-C03,Active,Regular,2019-03-23,HR Data Steward
+PER0010,Quinn Wong,Administration,CAMP-A01,Active,Civilian,2019-04-01,HR Data Steward
+PER0011,Taylor Lim,Training Support,CAMP-B02,Active,Contractor,2019-04-10,HR Data Steward
+PER0012,Drew Foo,Medical Administration,CAMP-C03,Active,Regular,2019-04-19,HR Data Steward
+PER0013,Jamie Ong,Operations Support,CAMP-A01,Active,Civilian,2019-04-28,HR Data Steward
+PER0014,Sam Koh,Facilities Operations,CAMP-B02,Active,Contractor,2019-05-07,HR Data Steward
+PER0015,Alex Tan,Logistics Services,CAMP-C03,Active,Regular,2019-05-16,HR Data Steward
+PER0016,Robin Low,Administration,CAMP-A01,Active,Civilian,2019-05-25,HR Data Steward
+PER0017,Harper Goh,Training Support,CAMP-B02,Active,Contractor,2019-06-03,HR Data Steward
+PER0018,Avery Ng,Medical Administration,CAMP-C03,Active,Regular,2019-06-12,HR Data Steward
+PER0019,Kai Ho,Operations Support,CAMP-A01,Inactive,Civilian,2019-06-21,HR Data Steward
+PER0020,Jordan Chan,Facilities Operations,CAMP-B02,Active,Contractor,2019-06-30,HR Data Steward
+PER0021,Skyler Chua,Logistics Services,CAMP-INVALID,Active,Regular,2019-07-09,HR Data Steward
+PER0022,Casey Lee,Administration,CAMP-A01,Active,Civilian,2019-07-18,HR Data Steward
+PER0023,Reese Yeo,Training Support,CAMP-B02,Active,Contractor,2019-07-27,HR Data Steward
+PER0024,Morgan Teo,Medical Administration,CAMP-C03,Active,Regular,2019-08-05,HR Data Steward
+PER0025,Quinn Wong,Operations Support,CAMP-A01,Active,Civilian,2019-08-14,HR Data Steward
+PER0026,Taylor Lim,Facilities Operations,CAMP-B02,Active,Contractor,2019-08-23,HR Data Steward
+PER0027,Drew Foo,Logistics Services,CAMP-C03,Active,Regular,2019-09-01,HR Data Steward
+PER0028,Jamie Ong,Administration,CAMP-A01,Active,Civilian,2019-09-10,HR Data Steward
+PER0029,Sam Koh,Training Support,CAMP-B02,Active,Contractor,2019-09-19,HR Data Steward
+PER0030,Alex Tan,Medical Administration,CAMP-C03,Active,Regular,2019-09-28,HR Data Steward
+PER0031,Robin Low,Operations Support,CAMP-A01,Active,Civilian,2019-10-07,HR Data Steward
+PER0032,Harper Goh,Facilities Operations,CAMP-B02,Active,Contractor,2019-10-16,HR Data Steward
+PER0033,Avery Ng,Logistics Services,CAMP-C03,Active,Regular,2019-10-25,HR Data Steward
+PER0034,Kai Ho,Administration,CAMP-A01,Active,Civilian,2019-11-03,HR Data Steward
+PER0035,Jordan Chan,Training Support,CAMP-B02,Active,Contractor,2019-11-12,HR Data Steward
+PER0036,Skyler Chua,Medical Administration,CAMP-C03,Active,Regular,2019-11-21,HR Data Steward
+PER0037,Casey Lee,Operations Support,CAMP-A01,Active,Civilian,2019-11-30,HR Data Steward
+PER0038,Reese Yeo,Facilities Operations,CAMP-B02,Inactive,Contractor,2019-12-09,HR Data Steward
+PER0039,Morgan Teo,Logistics Services,CAMP-C03,Active,Regular,2019-12-18,HR Data Steward
+PER0040,Quinn Wong,Administration,CAMP-A01,Active,Civilian,2019-12-27,HR Data Steward
+PER0041,Taylor Lim,Training Support,CAMP-B02,Active,Contractor,2020-01-05,HR Data Steward
+PER0042,Drew Foo,Medical Administration,CAMP-C03,Active,Regular,2020-01-14,HR Data Steward
+PER0043,Jamie Ong,Operations Support,CAMP-A01,Active,Civilian,2020-01-23,HR Data Steward
+PER0044,Sam Koh,Facilities Operations,CAMP-B02,Active,Contractor,2020-02-01,HR Data Steward
+PER0045,Alex Tan,Logistics Services,CAMP-C03,Active,Regular,2020-02-10,HR Data Steward
+PER0046,Robin Low,Administration,CAMP-A01,Active,Civilian,2020-02-19,HR Data Steward
+PER0047,Harper Goh,Training Support,CAMP-B02,Active,Contractor,2020-02-28,HR Data Steward
+PER0048,Avery Ng,Medical Administration,CAMP-C03,Active,Regular,2020-03-08,HR Data Steward
+PER0049,Kai Ho,Operations Support,CAMP-A01,Active,Civilian,2020-03-17,HR Data Steward
+PER0050,Jordan Chan,Facilities Operations,CAMP-B02,Active,Contractor,2020-03-26,HR Data Steward
+PER0051,Skyler Chua,Logistics Services,CAMP-C03,Active,Regular,2020-04-04,HR Data Steward
+PER0052,Casey Lee,Administration,CAMP-A01,Active,Civilian,2020-04-13,HR Data Steward
+PER0053,Reese Yeo,Training Support,CAMP-B02,Active,Contractor,2020-04-22,HR Data Steward
+PER0054,Morgan Teo,Medical Administration,CAMP-C03,Active,Regular,2020-05-01,HR Data Steward
+PER0055,Quinn Wong,Operations Support,CAMP-A01,Active,Civilian,2020-05-10,HR Data Steward
+PER0056,Taylor Lim,Facilities Operations,CAMP-B02,Active,Contractor,2020-05-19,HR Data Steward
+PER0057,Drew Foo,Logistics Services,CAMP-C03,Inactive,Regular,2020-05-28,HR Data Steward
+PER0058,Jamie Ong,Administration,CAMP-A01,Active,Civilian,2020-06-06,HR Data Steward
+PER0059,Sam Koh,Training Support,CAMP-B02,Active,Contractor,2020-06-15,HR Data Steward
+PER0060,Alex Tan,Medical Administration,CAMP-C03,Active,Regular,2020-06-24,HR Data Steward
+PER0061,Robin Low,Operations Support,CAMP-A01,Active,Civilian,2020-07-03,HR Data Steward
+PER0062,Harper Goh,Facilities Operations,CAMP-B02,Active,Contractor,2020-07-12,HR Data Steward
+PER0063,Avery Ng,Logistics Services,CAMP-C03,Active,Regular,2020-07-21,HR Data Steward
+PER0064,Kai Ho,Administration,CAMP-A01,Active,Civilian,2020-07-30,HR Data Steward
+PER0065,Jordan Chan,Training Support,CAMP-B02,Active,Contractor,2020-08-08,HR Data Steward
+PER0066,Skyler Chua,Medical Administration,CAMP-C03,Active,Regular,2020-08-17,HR Data Steward
+PER0067,Casey Lee,Operations Support,CAMP-A01,Active,Civilian,2020-08-26,HR Data Steward
+PER0068,Reese Yeo,Facilities Operations,CAMP-B02,Active,Contractor,2020-09-04,HR Data Steward
+PER0069,Morgan Teo,Logistics Services,CAMP-C03,Active,Regular,2020-09-13,HR Data Steward
+PER0070,Quinn Wong,Administration,CAMP-A01,Active,Civilian,2020-09-22,HR Data Steward
+PER0071,Taylor Lim,Training Support,CAMP-B02,Active,Contractor,2020-10-01,HR Data Steward
+PER0072,Drew Foo,Medical Administration,CAMP-C03,Active,Regular,2020-10-10,HR Data Steward
+PER0073,Jamie Ong,Operations Support,CAMP-A01,Active,Civilian,2020-10-19,HR Data Steward
+PER0074,Sam Koh,Facilities Operations,CAMP-B02,Active,Contractor,2020-10-28,HR Data Steward
+PER0075,Alex Tan,Logistics Services,CAMP-C03,Active,Regular,2020-11-06,HR Data Steward
+PER0076,Robin Low,Administration,CAMP-A01,Inactive,Civilian,2020-11-15,HR Data Steward
+PER0077,Harper Goh,Training Support,CAMP-B02,Active,Contractor,2020-11-24,HR Data Steward
+PER0078,Avery Ng,Medical Administration,CAMP-C03,Active,Regular,2020-12-03,HR Data Steward
+PER0079,Kai Ho,Operations Support,CAMP-A01,Active,Civilian,2020-12-12,HR Data Steward
+PER0080,Jordan Chan,Facilities Operations,CAMP-B02,Active,Contractor,2020-12-21,HR Data Steward
+PER0081,Skyler Chua,Logistics Services,CAMP-C03,Active,Regular,2020-12-30,HR Data Steward
+PER0082,Casey Lee,Administration,CAMP-A01,Active,Civilian,2021-01-08,HR Data Steward
+PER0083,Reese Yeo,Training Support,CAMP-B02,Active,Contractor,2021-01-17,HR Data Steward
+PER0084,Morgan Teo,Medical Administration,CAMP-C03,Active,Regular,2021-01-26,HR Data Steward
+PER0085,Quinn Wong,Operations Support,CAMP-A01,Active,Civilian,2021-02-04,HR Data Steward
+PER0086,Taylor Lim,Facilities Operations,CAMP-B02,Active,Contractor,2021-02-13,HR Data Steward
+PER0087,Drew Foo,Logistics Services,CAMP-C03,Active,Regular,2021-02-22,HR Data Steward
+PER0088,Jamie Ong,Administration,CAMP-A01,Active,Civilian,2021-03-03,HR Data Steward
+PER0089,Sam Koh,Training Support,CAMP-B02,Active,Contractor,2021-03-12,HR Data Steward
+PER0090,Alex Tan,Medical Administration,CAMP-C03,Active,Regular,2021-03-21,HR Data Steward
+PER0091,Robin Low,Operations Support,CAMP-A01,Active,Civilian,2021-03-30,HR Data Steward
+PER0092,Harper Goh,Facilities Operations,CAMP-B02,Active,Contractor,2021-04-08,HR Data Steward
+PER0093,Avery Ng,Logistics Services,CAMP-C03,Active,Regular,2021-04-17,HR Data Steward
+PER0094,Kai Ho,Administration,CAMP-A01,Active,Civilian,2021-04-26,HR Data Steward
+PER0095,Jordan Chan,Training Support,CAMP-B02,Inactive,Contractor,2021-05-05,HR Data Steward
+PER0096,Skyler Chua,Medical Administration,CAMP-C03,Active,Regular,2021-05-14,HR Data Steward
+PER0097,Casey Lee,Operations Support,CAMP-A01,Active,Civilian,2021-05-23,HR Data Steward
+PER0098,Reese Yeo,Facilities Operations,CAMP-B02,Active,Contractor,2021-06-01,HR Data Steward
+PER0099,Morgan Teo,Logistics Services,CAMP-C03,Active,Regular,2021-06-10,HR Data Steward
+PER0100,Quinn Wong,Administration,CAMP-A01,Active,Civilian,2021-06-19,HR Data Steward
+PER0101,Taylor Lim,Training Support,CAMP-B02,Active,Contractor,2021-06-28,HR Data Steward
+PER0102,Drew Foo,Medical Administration,CAMP-C03,Active,Regular,2021-07-07,HR Data Steward
+PER0103,Jamie Ong,Operations Support,CAMP-A01,Active,Civilian,2021-07-16,HR Data Steward
+PER0104,Sam Koh,Facilities Operations,CAMP-B02,Active,Contractor,2021-07-25,HR Data Steward
+PER0105,Alex Tan,Logistics Services,CAMP-C03,Active,Regular,2021-08-03,HR Data Steward
+PER0106,Robin Low,Administration,CAMP-A01,Active,Civilian,2021-08-12,HR Data Steward
+PER0107,Harper Goh,Training Support,CAMP-B02,Active,Contractor,2021-08-21,HR Data Steward
+PER0108,Avery Ng,Medical Administration,CAMP-C03,Active,Regular,2021-08-30,HR Data Steward
+PER0109,Kai Ho,Operations Support,CAMP-A01,Active,Civilian,2021-09-08,HR Data Steward
+PER0110,Jordan Chan,Facilities Operations,CAMP-B02,Active,Contractor,2021-09-17,HR Data Steward
+PER0111,Skyler Chua,Logistics Services,CAMP-C03,Active,Regular,2021-09-26,HR Data Steward
+PER0112,Casey Lee,Administration,CAMP-A01,Active,Civilian,2021-10-05,HR Data Steward
+PER0113,Reese Yeo,Training Support,CAMP-B02,Active,Contractor,2021-10-14,HR Data Steward
+PER0114,Morgan Teo,Medical Administration,CAMP-C03,Inactive,Regular,2021-10-23,HR Data Steward
+PER0115,Quinn Wong,Operations Support,CAMP-A01,Active,Civilian,2021-11-01,HR Data Steward
+PER0116,Taylor Lim,Facilities Operations,CAMP-B02,Active,Contractor,2021-11-10,HR Data Steward
+PER0117,Drew Foo,Logistics Services,CAMP-C03,Active,Regular,2021-11-19,HR Data Steward
+PER0118,Jamie Ong,Administration,CAMP-A01,Active,Civilian,2021-11-28,HR Data Steward
+PER0119,Sam Koh,Training Support,CAMP-B02,Active,Contractor,2021-12-07,HR Data Steward
+PER0120,Alex Tan,Medical Administration,CAMP-C03,Active,Regular,2021-12-16,HR Data Steward
+PER0121,Robin Low,Operations Support,CAMP-A01,Active,Civilian,2021-12-25,HR Data Steward
+PER0122,Harper Goh,Facilities Operations,CAMP-B02,Active,Contractor,2022-01-03,HR Data Steward
+PER0123,Avery Ng,Logistics Services,CAMP-C03,Active,Regular,2022-01-12,HR Data Steward
+PER0124,Kai Ho,Administration,CAMP-A01,Active,Civilian,2022-01-21,HR Data Steward
+PER0125,Jordan Chan,Training Support,CAMP-B02,Active,Contractor,2022-01-30,HR Data Steward
+PER0126,Skyler Chua,Medical Administration,CAMP-C03,Active,Regular,2022-02-08,HR Data Steward
+PER0127,Casey Lee,Operations Support,CAMP-A01,Active,Civilian,2022-02-17,HR Data Steward
+PER0128,Reese Yeo,Facilities Operations,CAMP-B02,Active,Contractor,2022-02-26,HR Data Steward
+PER0129,Morgan Teo,Logistics Services,CAMP-C03,Active,Regular,2022-03-07,HR Data Steward
+PER0130,Quinn Wong,Administration,CAMP-A01,Active,Civilian,2022-03-16,HR Data Steward
+PER0131,Taylor Lim,Training Support,CAMP-B02,Active,Contractor,2022-03-25,HR Data Steward
+PER0132,Drew Foo,Medical Administration,CAMP-C03,Active,Regular,2022-04-03,HR Data Steward
+PER0133,Jamie Ong,Operations Support,CAMP-A01,Inactive,Civilian,2022-04-12,HR Data Steward
+PER0134,Sam Koh,Facilities Operations,CAMP-B02,Active,Contractor,2022-04-21,HR Data Steward
+PER0135,Alex Tan,Logistics Services,CAMP-C03,Active,Regular,2022-04-30,HR Data Steward
+PER0136,Robin Low,Administration,CAMP-A01,Active,Civilian,2022-05-09,HR Data Steward
+PER0137,Harper Goh,Training Support,CAMP-B02,Active,Contractor,2022-05-18,HR Data Steward
+PER0138,Avery Ng,Medical Administration,CAMP-C03,Active,Regular,2022-05-27,HR Data Steward
+PER0139,Kai Ho,Operations Support,CAMP-A01,Active,Civilian,2022-06-05,HR Data Steward
+PER0140,Jordan Chan,Facilities Operations,CAMP-B02,Active,Contractor,2022-06-14,HR Data Steward
+PER0141,Skyler Chua,Logistics Services,CAMP-C03,Active,Regular,2022-06-23,HR Data Steward
+PER0142,Casey Lee,Administration,CAMP-A01,Active,Civilian,2022-07-02,HR Data Steward
+PER0143,Reese Yeo,Training Support,CAMP-B02,Active,Contractor,2022-07-11,HR Data Steward
+PER0144,Morgan Teo,Medical Administration,CAMP-C03,Active,Regular,2022-07-20,HR Data Steward
+PER0145,Quinn Wong,Operations Support,CAMP-A01,Active,Civilian,2022-07-29,HR Data Steward
+PER0146,Taylor Lim,Facilities Operations,CAMP-B02,Active,Contractor,2022-08-07,HR Data Steward
+PER0147,Drew Foo,Logistics Services,CAMP-C03,Active,Regular,2022-08-16,HR Data Steward
+PER0148,Jamie Ong,Administration,CAMP-A01,Active,Civilian,2022-08-25,HR Data Steward
+PER0149,Sam Koh,Training Support,CAMP-B02,Active,Contractor,2022-09-03,HR Data Steward
+PER0150,Alex Tan,Medical Administration,CAMP-C03,Active,Regular,2022-09-12,HR Data Steward
+PER0151,Robin Low,Operations Support,CAMP-A01,Active,Civilian,2022-09-21,HR Data Steward
+PER0152,Harper Goh,Facilities Operations,CAMP-B02,Inactive,Contractor,2022-09-30,HR Data Steward
+PER0153,Avery Ng,Logistics Services,CAMP-C03,Active,Regular,2022-10-09,HR Data Steward
+PER0154,Kai Ho,Administration,CAMP-A01,Active,Civilian,2022-10-18,HR Data Steward
+PER0155,Jordan Chan,Training Support,CAMP-B02,Active,Contractor,2022-10-27,HR Data Steward
+PER0156,Skyler Chua,Medical Administration,CAMP-C03,Active,Regular,2022-11-05,HR Data Steward
+PER0157,Casey Lee,Operations Support,CAMP-A01,Active,Civilian,2022-11-14,HR Data Steward
+PER0158,Reese Yeo,Facilities Operations,CAMP-B02,Active,Contractor,2022-11-23,HR Data Steward
+PER0159,Morgan Teo,Logistics Services,CAMP-C03,Active,Regular,2022-12-02,HR Data Steward
+PER0160,Quinn Wong,Administration,CAMP-A01,Active,Civilian,2022-12-11,HR Data Steward
+PER0161,Taylor Lim,Training Support,CAMP-B02,Active,Contractor,2022-12-20,HR Data Steward
+PER0162,Drew Foo,Medical Administration,CAMP-C03,Active,Regular,2022-12-29,HR Data Steward
+PER0163,Jamie Ong,Operations Support,CAMP-A01,Active,Civilian,2023-01-07,HR Data Steward
+PER0164,Sam Koh,Facilities Operations,CAMP-B02,Active,Contractor,2023-01-16,HR Data Steward
+PER0165,Alex Tan,Logistics Services,CAMP-C03,Active,Regular,2023-01-25,HR Data Steward
+PER0166,Robin Low,Administration,CAMP-A01,Active,Civilian,2023-02-03,HR Data Steward
+PER0167,Harper Goh,Training Support,CAMP-B02,Active,Contractor,2023-02-12,HR Data Steward
+PER0168,Avery Ng,Medical Administration,CAMP-C03,Active,Regular,2023-02-21,HR Data Steward
+PER0169,Kai Ho,Operations Support,CAMP-A01,Active,Civilian,2023-03-02,HR Data Steward
+PER0170,Jordan Chan,Facilities Operations,CAMP-B02,Active,Contractor,2023-03-11,HR Data Steward
+PER0171,Skyler Chua,Logistics Services,CAMP-C03,Inactive,Regular,2023-03-20,HR Data Steward
+PER0172,Casey Lee,Administration,CAMP-A01,Active,Civilian,2023-03-29,HR Data Steward
+PER0173,Reese Yeo,Training Support,CAMP-B02,Active,Contractor,2023-04-07,HR Data Steward
+PER0174,Morgan Teo,Medical Administration,CAMP-C03,Active,Regular,2023-04-16,HR Data Steward
+PER0175,Quinn Wong,Operations Support,CAMP-A01,Active,Civilian,2023-04-25,HR Data Steward
+PER0176,Taylor Lim,Facilities Operations,CAMP-B02,Active,Contractor,2023-05-04,HR Data Steward
+PER0177,Drew Foo,Logistics Services,CAMP-C03,Active,Regular,2023-05-13,HR Data Steward
+PER0178,Jamie Ong,Administration,CAMP-A01,Active,Civilian,2023-05-22,HR Data Steward
+PER0179,Sam Koh,Training Support,CAMP-B02,Active,Contractor,2023-05-31,HR Data Steward
+PER0180,Alex Tan,Medical Administration,CAMP-C03,Active,Regular,2023-06-09,HR Data Steward
+PER0181,Robin Low,Operations Support,CAMP-A01,Active,Civilian,2023-06-18,HR Data Steward
+PER0182,Harper Goh,Facilities Operations,CAMP-B02,Active,Contractor,2023-06-27,HR Data Steward
+PER0183,Avery Ng,Logistics Services,CAMP-C03,Active,Regular,2023-07-06,HR Data Steward
+PER0184,Kai Ho,Administration,CAMP-A01,Active,Civilian,2023-07-15,HR Data Steward
+PER0185,Jordan Chan,Training Support,CAMP-B02,Active,Contractor,2023-07-24,HR Data Steward
+PER0186,Skyler Chua,Medical Administration,CAMP-C03,Active,Regular,2023-08-02,HR Data Steward
+PER0187,Casey Lee,Operations Support,CAMP-A01,Active,Civilian,2023-08-11,HR Data Steward
+PER0188,Reese Yeo,Facilities Operations,CAMP-B02,Active,Contractor,2023-08-20,HR Data Steward
+PER0189,Morgan Teo,Logistics Services,CAMP-C03,Active,Regular,2023-08-29,HR Data Steward
+PER0190,Quinn Wong,Administration,CAMP-A01,Inactive,Civilian,2023-09-07,HR Data Steward
+PER0191,Taylor Lim,Training Support,CAMP-B02,Active,Contractor,2023-09-16,HR Data Steward
+PER0192,Drew Foo,Medical Administration,CAMP-C03,Active,Regular,2023-09-25,HR Data Steward
+PER0193,Jamie Ong,Operations Support,CAMP-A01,Active,Civilian,2023-10-04,HR Data Steward
+PER0194,Sam Koh,Facilities Operations,CAMP-B02,Active,Contractor,2023-10-13,HR Data Steward
+PER0195,Alex Tan,Logistics Services,CAMP-C03,Active,Regular,2023-10-22,HR Data Steward
+PER0196,Robin Low,Administration,CAMP-A01,Active,Civilian,2023-10-31,HR Data Steward
+PER0197,Harper Goh,Training Support,CAMP-B02,Active,Contractor,2023-11-09,HR Data Steward
+PER0198,Avery Ng,Medical Administration,CAMP-C03,Active,Regular,2023-11-18,HR Data Steward
+PER0199,Kai Ho,Operations Support,CAMP-A01,Active,Civilian,2023-11-27,HR Data Steward
+PER0200,Jordan Chan,Facilities Operations,CAMP-B02,Active,Contractor,2023-12-06,HR Data Steward
+PER0201,Skyler Chua,Logistics Services,CAMP-C03,Active,Regular,2023-12-15,HR Data Steward
+PER0202,Casey Lee,Administration,CAMP-A01,Active,Civilian,2023-12-24,HR Data Steward
+PER0203,Reese Yeo,Training Support,CAMP-B02,Active,Contractor,2024-01-02,HR Data Steward
+PER0204,Morgan Teo,Medical Administration,CAMP-C03,Active,Regular,2024-01-11,HR Data Steward
+PER0205,Quinn Wong,Operations Support,CAMP-A01,Active,Civilian,2024-01-20,HR Data Steward
+PER0206,Taylor Lim,Facilities Operations,CAMP-B02,Active,Contractor,2024-01-29,HR Data Steward
+PER0207,Drew Foo,Logistics Services,CAMP-C03,Active,Regular,2024-02-07,HR Data Steward
+PER0208,Jamie Ong,Administration,CAMP-A01,Active,Civilian,2024-02-16,HR Data Steward
+PER0209,Sam Koh,Training Support,CAMP-B02,Inactive,Contractor,2024-02-25,HR Data Steward
+PER0210,Alex Tan,Medical Administration,CAMP-C03,Active,Regular,2024-03-05,HR Data Steward
+PER0211,Robin Low,Operations Support,CAMP-A01,Active,Civilian,2024-03-14,HR Data Steward
+PER0212,Harper Goh,Facilities Operations,CAMP-B02,Active,Contractor,2024-03-23,HR Data Steward
+PER0213,Avery Ng,Logistics Services,CAMP-C03,Active,Regular,2024-04-01,HR Data Steward
+PER0214,Kai Ho,Administration,CAMP-A01,Active,Civilian,2024-04-10,HR Data Steward
+PER0215,Jordan Chan,Training Support,CAMP-B02,Active,Contractor,2024-04-19,HR Data Steward
+PER0216,Skyler Chua,Medical Administration,CAMP-C03,Active,Regular,2024-04-28,HR Data Steward
+PER0217,Casey Lee,Operations Support,CAMP-A01,Active,Civilian,2024-05-07,HR Data Steward
+PER0218,Reese Yeo,Facilities Operations,CAMP-B02,Active,Contractor,2024-05-16,HR Data Steward
+PER0219,Morgan Teo,Logistics Services,CAMP-C03,Active,Regular,2024-05-25,HR Data Steward
+PER0220,Quinn Wong,Administration,CAMP-A01,Active,Civilian,2024-06-03,HR Data Steward
+PER0221,Taylor Lim,Training Support,CAMP-B02,Active,Contractor,2024-06-12,HR Data Steward
+PER0222,Drew Foo,Medical Administration,CAMP-C03,Active,Regular,2024-06-21,HR Data Steward
+PER0223,Jamie Ong,Operations Support,CAMP-A01,Active,Civilian,2024-06-30,HR Data Steward
+PER0224,Sam Koh,Facilities Operations,CAMP-B02,Active,Contractor,2024-07-09,HR Data Steward
+PER0225,Alex Tan,Logistics Services,CAMP-C03,Active,Regular,2024-07-18,HR Data Steward
+PER0226,Robin Low,Administration,CAMP-A01,Active,Civilian,2024-07-27,HR Data Steward
+PER0227,Harper Goh,Training Support,CAMP-B02,Active,Contractor,2024-08-05,HR Data Steward
+PER0228,Avery Ng,Medical Administration,CAMP-C03,Inactive,Regular,2024-08-14,HR Data Steward
+PER0229,Kai Ho,Operations Support,CAMP-A01,Active,Civilian,2024-08-23,HR Data Steward
+PER0230,Jordan Chan,Facilities Operations,CAMP-B02,Active,Contractor,2024-09-01,HR Data Steward
+PER0231,Skyler Chua,Logistics Services,CAMP-C03,Active,Regular,2024-09-10,HR Data Steward
+PER0232,Casey Lee,Administration,CAMP-A01,Active,Civilian,2024-09-19,HR Data Steward
+PER0233,Reese Yeo,Training Support,CAMP-B02,Active,Contractor,2024-09-28,HR Data Steward
+PER0234,Morgan Teo,Medical Administration,CAMP-C03,Active,Regular,2024-10-07,HR Data Steward
+PER0235,Quinn Wong,Operations Support,CAMP-A01,Active,Civilian,2024-10-16,HR Data Steward
+PER0236,Taylor Lim,Facilities Operations,CAMP-B02,Active,Contractor,2024-10-25,HR Data Steward
+PER0237,Drew Foo,Logistics Services,CAMP-C03,Active,Regular,2024-11-03,HR Data Steward
+PER0238,Jamie Ong,Administration,CAMP-A01,Active,Civilian,2024-11-12,HR Data Steward
+PER0239,Sam Koh,Training Support,CAMP-B02,Active,Contractor,2024-11-21,HR Data Steward
+PER0240,Alex Tan,Medical Administration,CAMP-C03,Active,Regular,2024-11-30,HR Data Steward
