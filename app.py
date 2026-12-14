@@ -4,7 +4,6 @@ import uvicorn
 
 app = FastAPI(title="CSV Data API")
 
-# Load CSV once at startup
 df = pd.read_csv("data.csv")
 
 @app.get("/data")
@@ -12,6 +11,10 @@ def get_data(request: Request):
     filtered_df = df.copy()
     
     for col, val in request.query_params.items():
+        # Ignore empty values sent by IBM API Connect (e.g., ?personnel_id=)
+        if val is None or val.strip() == "":
+            continue
+            
         if col not in filtered_df.columns:
             raise HTTPException(
                 status_code=400, 
@@ -19,7 +22,6 @@ def get_data(request: Request):
             )
         filtered_df = filtered_df[filtered_df[col].astype(str) == val]
     
-    # Replace Pandas NaN with None so it serializes cleanly to JSON null
     clean_df = filtered_df.astype(object).where(pd.notnull(filtered_df), None)
     return clean_df.to_dict(orient="records")
 
